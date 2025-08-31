@@ -51,5 +51,12 @@ for i in range(20, 0, -1):
 
 # Acumulador variable que suma, multiplica o concatena valores
 
-# 
+#  Contar numeros del 1 al 100 con multiplos de 3
+
+conteo = 0
+for i in range(1, 101):
+    if i % 3 == 0:
+        conteo = conteo + 1
+print(f"Los multiplos de 3 son: {conteo}")
+
 
