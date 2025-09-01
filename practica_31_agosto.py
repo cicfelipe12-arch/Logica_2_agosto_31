@@ -59,4 +59,28 @@ for i in range(1, 101):
         conteo = conteo + 1
 print(f"Los multiplos de 3 son: {conteo}")
 
+# # sumar del 1 al 100 (acumulador)
+
+suma = 0
+for i in range(1, 101):
+    suma = suma + i
+print(f'la suma de los primeros 100 numeros es: {suma}')
+
+# # promedio de N numeros ingresados por el usuario 
+
+N = 5
+acum = 0
+
+for _ in range(N):
+    x = float(input("hey, dame un numero: "))
+    acum = acum + x
+prom = acum / N
+print(f'el promedio es: {prom}')
+
+# Buenas practicas
+
+# inicializa antes del bucle (conteo = 0, suma = 0, etc.)
+# usa nombres claros: conteo_pares, total_ventas, etc.
+# evita "pisar" nombres integrados de python (evita sum como variable)
+
 
